@@ -1,0 +1,20 @@
+{
+  "name": "ufmt",
+  "package": "ufmt",
+  "version": "1.0.0",
+  "title": "مكتبة ufmt — مكتبة ufmt للغة APL للغة APL",
+  "description": "مكتبة ufmt للغة APL. كلمات عربية للغة APL تلف حزمة ufmt.",
+  "entry": "ufmt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ufmt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ufmt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ufmt"
+}
