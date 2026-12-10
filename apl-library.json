@@ -3,7 +3,7 @@
  "package": "ufmt",
  "version": "1.0.0",
  "title": "مكتبة ufmt للغة APL",
- "description": "مكتبة ufmt للغة APL. كلمات عربية للغة APL تلف حزمة ufmt.",
+ "description": "تنسيق شيفرة بايثون بأمان وذرّية بأسماء عربية: بلاك وµsort.",
  "entry": "ufmt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
